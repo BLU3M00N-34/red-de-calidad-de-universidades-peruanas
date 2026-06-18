@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Informático - Red de Calidad</title>
+    <!-- Incluimos Tailwind CSS para los estilos rápidos y modernos -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <!-- BARRA DE NAVEGACIÓN SUPERIOR (Estilo Portal) -->
+    <nav class="bg-white shadow-md border-b-4 border-blue-800">
+        <!-- Cabecera y Logos -->
+        <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center space-x-3 mb-4 md:mb-0">
+                <div class="text-3xl font-extrabold text-blue-900 tracking-tight">
+                    REDCUP
+                </div>
+                <div class="border-l-2 border-gray-300 pl-3">
+                    <span class="text-sm font-bold text-gray-700 block">Red de Calidad</span>
+                    <span class="text-xs text-gray-500 block">De Universidades Peruanas</span>
+                </div>
+            </div>
+            
+            <!-- Logos de Referencia Institucional -->
+            <div class="flex space-x-4">
+                <div class="h-12 w-32 bg-gray-50 border border-gray-200 rounded flex items-center justify-center text-xs font-semibold text-gray-400 shadow-inner">
+                    <i class="fas fa-building mr-2"></i> Logo SUNEDU
+                </div>
+                <div class="h-12 w-32 bg-gray-50 border border-gray-200 rounded flex items-center justify-center text-xs font-semibold text-gray-400 shadow-inner">
+                    <i class="fas fa-award mr-2"></i> Logo SINEACE
+                </div>
+            </div>
+        </div>
+
+        <!-- Menú Principal Solicitado -->
+        <div class="bg-blue-50 border-t border-gray-100">
+            <div class="max-w-7xl mx-auto px-4 flex space-x-8 text-sm font-semibold text-blue-900 overflow-x-auto py-3">
+                <a href="#" class="hover:text-orange-600 transition-colors duration-200 uppercase tracking-wide">Quiénes Somos</a>
+                <a href="#" class="hover:text-orange-600 transition-colors duration-200 uppercase tracking-wide">Miembros</a>
+                <a href="miembros_calidad.html" class="hover:text-orange-600 transition-colors duration-200 uppercase tracking-wide">Actividades</a>
+                <a href="#" class="hover:text-orange-600 transition-colors duration-200 uppercase tracking-wide">Programas</a>
+                <a href="#" class="hover:text-orange-600 transition-colors duration-200 uppercase tracking-wide">Transparencia</a>
+                <a href="#" class="hover:text-orange-600 transition-colors duration-200 uppercase tracking-wide">Congresos y Encuentros</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ÁREA PRINCIPAL (Estilo Dashboard / Sistema) -->
+    <div class="max-w-7xl mx-auto px-4 py-8 flex flex-col md:flex-row gap-6">
+        
+        <!-- Menú Lateral (Sidebar como en la referencia azul oscura) -->
+        <aside class="w-full md:w-64 bg-slate-700 text-white rounded-lg shadow-lg overflow-hidden flex-shrink-0">
+            <div class="p-5 bg-slate-800 border-b border-slate-600">
+                <h3 class="font-bold text-lg"><i class="fas fa-desktop mr-2 text-orange-400"></i> Panel de Control</h3>
+            </div>
+            <ul class="p-3 space-y-2 text-sm">
+                <li><a href="#" class="flex items-center p-2 bg-slate-600 rounded text-white"><i class="fas fa-home w-6"></i> Inicio / Dashboard</a></li>
+                <li><a href="miembros_calidad.html" class="flex items-center p-2 hover:bg-slate-600 rounded text-slate-300 transition-colors"><i class="fas fa-users w-6"></i> Gestión de Miembros</a></li>
+                <li><a href="#" class="flex items-center p-2 hover:bg-slate-600 rounded text-slate-300 transition-colors"><i class="fas fa-file-alt w-6"></i> Trámites de Calidad</a></li>
+                <li><a href="#" class="flex items-center p-2 hover:bg-slate-600 rounded text-slate-300 transition-colors"><i class="fas fa-chart-bar w-6"></i> Reportes SINEACE</a></li>
+            </ul>
+        </aside>
+
+        <!-- Contenido Central de Datos -->
+        <main class="flex-1">
+            <div class="flex justify-between items-center mb-6">
+                <h1 class="text-2xl font-bold text-gray-800">Resumen de la Red</h1>
+                <span class="text-sm text-gray-500">Última actualización: Hoy</span>
+            </div>
+
+            <!-- Tarjetas de Indicadores Rápidos -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+                <div class="bg-white p-5 rounded-lg shadow border-l-4 border-yellow-400">
+                    <h4 class="text-xs text-gray-500 font-bold uppercase">Universidades Afiliadas</h4>
+                    <p class="text-2xl font-black text-gray-800 mt-1">42</p>
+                </div>
+                <div class="bg-white p-5 rounded-lg shadow border-l-4 border-green-500">
+                    <h4 class="text-xs text-gray-500 font-bold uppercase">Programas Acreditados</h4>
+                    <p class="text-2xl font-black text-gray-800 mt-1">156</p>
+                </div>
+                <div class="bg-white p-5 rounded-lg shadow border-l-4 border-blue-500">
+                    <h4 class="text-xs text-gray-500 font-bold uppercase">Trámites en Curso</h4>
+                    <p class="text-2xl font-black text-gray-800 mt-1">18</p>
+                </div>
+                <div class="bg-white p-5 rounded-lg shadow border-l-4 border-red-500">
+                    <h4 class="text-xs text-gray-500 font-bold uppercase">Eventos Próximos</h4>
+                    <p class="text-2xl font-black text-gray-800 mt-1">3</p>
+                </div>
+            </div>
+
+            <!-- Sección de Gráficos (Simulando los gráficos de torta de la referencia) -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                
+                <!-- Gráfico 1 -->
+                <div class="bg-white p-6 rounded-lg shadow border border-gray-200">
+                    <h3 class="text-gray-700 font-bold mb-4 border-b pb-2 text-sm">Estado de Licenciamiento (SUNEDU)</h3>
+                    <!-- Simulación de gráfico de torta con CSS -->
+                    <div class="flex justify-center my-6">
+                        <div class="w-40 h-40 rounded-full border-[16px] border-blue-500 border-r-green-500 border-b-green-500"></div>
+                    </div>
+                    <div class="flex justify-center space-x-6 text-xs mt-2">
+                        <span class="flex items-center"><span class="w-3 h-3 bg-green-500 rounded-full mr-2"></span> Licenciadas</span>
+                        <span class="flex items-center"><span class="w-3 h-3 bg-blue-500 rounded-full mr-2"></span> En Proceso</span>
+                    </div>
+                </div>
+
+                <!-- Gráfico 2 -->
+                <div class="bg-white p-6 rounded-lg shadow border border-gray-200">
+                    <h3 class="text-gray-700 font-bold mb-4 border-b pb-2 text-sm">Acreditaciones de Calidad (SINEACE)</h3>
+                    <!-- Simulación de gráfico de torta tricolor con CSS -->
+                    <div class="flex justify-center my-6">
+                        <div class="w-40 h-40 rounded-full border-[16px] border-orange-400 border-t-red-500 border-l-green-500"></div>
+                    </div>
+                    <div class="flex justify-center space-x-4 text-xs mt-2">
+                        <span class="flex items-center"><span class="w-3 h-3 bg-green-500 rounded-full mr-1"></span> Aprobado</span>
+                        <span class="flex items-center"><span class="w-3 h-3 bg-orange-400 rounded-full mr-1"></span> Observado</span>
+                        <span class="flex items-center"><span class="w-3 h-3 bg-red-500 rounded-full mr-1"></span> Rechazado</span>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
